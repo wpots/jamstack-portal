@@ -67,9 +67,7 @@ query getProgramPageQuery($concertId: String!) {
                   }
                   title
                   artist
-                  albumart {
-                    url
-                  }
+                  imageUrl
                 }
               }
             }

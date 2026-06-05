@@ -164,10 +164,7 @@ export default defineComponent({
     const { getSongRatings, resolveSongRating, setUserRating, isRatedSong } = useFeedback();
     const songTitle = computed(() => props.song?.title || 'Onbekend nummer');
     const songArtist = computed(() => props.song?.artist || '');
-    const songAlbumArt = computed(() => {
-      const url = props.song?.albumart?.url;
-      return url ? `${url}?w=150` : '';
-    });
+    const songAlbumArt = computed(() => props.song?.imageUrl?.trim() || '');
     const songId = computed(() => {
       if (props.ratingId) {
         return props.ratingId;

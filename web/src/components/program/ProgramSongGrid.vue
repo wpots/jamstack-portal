@@ -34,6 +34,7 @@ import AppRatingItem from '@/components/AppRatingItem.vue';
 import ProgramSongCard from '@/components/program/ProgramSongCard.vue';
 import { useContent } from '@/composables/useContent';
 import { useFeedback } from '@/composables/useFeedback';
+import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
 import { resolveRatingSongIdentity } from '@/composables/useFeedback/resolveRatingSong.ts';
 import { useFeedbackAvailability } from '@/composables/useFeedback/availability';
 import type { LinkedScore } from '@/composables/useContent/program.types';
@@ -76,10 +77,7 @@ export default defineComponent({
       const repertoireMatch = identity.repertoireMatch;
 
       return {
-        albumart:
-          song.linkedScore?.albumart ||
-          repertoireMatch?.albumart ||
-          (song.imageUrl ? { url: song.imageUrl } : undefined),
+        imageUrl: resolveImageUrlFromSources(song, song.linkedScore, repertoireMatch),
         artist: song.linkedScore?.artist || repertoireMatch?.artist || song.artist,
         sys: identity.id.startsWith('rating-') ? undefined : { id: identity.id },
         title: song.linkedScore?.title || repertoireMatch?.title || song.title,

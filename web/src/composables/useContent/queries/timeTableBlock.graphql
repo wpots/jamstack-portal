@@ -15,9 +15,7 @@ query getTimeTableQuery($concertId: String!) {
             items {
               title
               artist
-              albumart {
-                url
-              }
+              imageUrl
               sys {
                 id
               }
@@ -32,9 +30,7 @@ query getTimeTableQuery($concertId: String!) {
             items {
               title
               artist
-              albumart {
-                url
-              }
+              imageUrl
               sys {
                 id
               }

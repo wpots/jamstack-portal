@@ -5,9 +5,7 @@ query getRepertoirBlock($anchor: String!) {
         items {
           artist
           title
-          albumart {
-            url
-          }
+          imageUrl
         }
       }
     }

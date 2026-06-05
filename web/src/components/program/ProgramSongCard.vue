@@ -17,6 +17,7 @@
 
 <script lang="ts">
 import { computed, defineComponent, PropType } from 'vue';
+import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
 import type { LinkedScore } from '@/composables/useContent/program.types';
 
 type ProgramSongCardTag = 'article' | 'div';
@@ -46,7 +47,7 @@ export default defineComponent({
   },
   setup(props) {
     const albumArtUrl = computed(
-      () => props.song.imageUrl || props.song.linkedScore?.albumart?.url || '',
+      () => resolveImageUrlFromSources(props.song, props.song.linkedScore),
     );
     const titleText = computed(() => props.song.title || props.song.linkedScore?.title || '');
     const artistText = computed(() => props.song.artist || props.song.linkedScore?.artist || '');

@@ -53,9 +53,7 @@
                   {
                     "title": "Fix You",
                     "artist": "Coldplay",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/fix-you.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-fix-you"
                     }
@@ -70,9 +68,7 @@
                   {
                     "title": "Virtual Insanity",
                     "artist": "Jamiroquai",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/virtual-insanity.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-virtual-insanity"
                     }
@@ -80,9 +76,7 @@
                   {
                     "title": "Skywalker",
                     "artist": "Miguel",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/skywalker.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-skywalker"
                     }
@@ -90,9 +84,7 @@
                   {
                     "title": "The Greatest Show",
                     "artist": "The Greatest Showman",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/greatest-show.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-greatest-showman"
                     }
@@ -111,9 +103,7 @@
                   {
                     "title": "Espresso",
                     "artist": "Sabrina Carpenter",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/espresso.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-espresso"
                     }
@@ -121,9 +111,7 @@
                   {
                     "title": "Toxic",
                     "artist": "Britney Spears",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/toxic.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-toxic"
                     }
@@ -131,9 +119,7 @@
                   {
                     "title": "No Roots",
                     "artist": "Alice Merton",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/no-roots.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-no-roots"
                     }
@@ -148,9 +134,7 @@
                   {
                     "title": "From Now On",
                     "artist": "The Greatest Showman",
-                    "albumart": {
-                      "url": "//images.ctfassets.net/legacy/from-now-on.jpg"
-                    },
+                    "imageUrl": null,
                     "sys": {
                       "id": "legacy-from-now-on"
                     }

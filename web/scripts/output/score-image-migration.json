@@ -1,0 +1,409 @@
+{
+  "generatedAt": "2026-06-05T18:50:49.649Z",
+  "mode": "apply",
+  "total": 45,
+  "updated": [
+    {
+      "id": "31r1DC02hk13oBHt2vDFs8",
+      "title": "Toxic",
+      "artist": "Britney Spears",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02efc6988972cb04105f002cd4",
+      "spotifyTrack": "Toxic",
+      "spotifyArtist": "Britney Spears",
+      "confidence": 8
+    },
+    {
+      "id": "31qY3HFst49VPCOniogUm3",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02659cd4673230913b3918e0d5",
+      "spotifyTrack": "Espresso",
+      "spotifyArtist": "Sabrina Carpenter",
+      "confidence": 8
+    },
+    {
+      "id": "5KJZHJezbIkxZOXsMhOU75",
+      "title": "Licht en Donker",
+      "artist": "Froukje",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0256cce49ff286b417e1a355d3",
+      "spotifyTrack": "Licht En Donker",
+      "spotifyArtist": "Froukje",
+      "confidence": 8
+    },
+    {
+      "id": "3phVbXkkNAwVNWAQFzNAq2",
+      "title": "No Time To Die",
+      "artist": "Billie Eilish",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02f7b7174bef6f3fbfda3a0bb7",
+      "spotifyTrack": "No Time To Die",
+      "spotifyArtist": "Billie Eilish",
+      "confidence": 8
+    },
+    {
+      "id": "4J2e2ljv1JZwsPnVujxiiO",
+      "title": "Fix You",
+      "artist": "Coldplay",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e024e0362c225863f6ae2432651",
+      "spotifyTrack": "Fix You",
+      "spotifyArtist": "Coldplay",
+      "confidence": 8
+    },
+    {
+      "id": "3wZAV4it9iWAmlKDrVj4R6",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02ec548c00d3ac2f10be73366d",
+      "spotifyTrack": "Creep",
+      "spotifyArtist": "Radiohead",
+      "confidence": 8
+    },
+    {
+      "id": "3nrGwsz2CWrcF9rgJPzf0g",
+      "title": "Love You More",
+      "artist": "Racoon",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02f9dd12b8340a3fd58c772d5a",
+      "spotifyTrack": "Love You More",
+      "spotifyArtist": "Racoon",
+      "confidence": 8
+    },
+    {
+      "id": "WwNL1FmYmvcepUDr1Lxmf",
+      "title": "What Happens When A Woman",
+      "artist": "Artemisia",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02294bdae302e6518595332863",
+      "spotifyTrack": "What Happens When a Woman",
+      "spotifyArtist": "Artemisia",
+      "confidence": 8
+    },
+    {
+      "id": "4YP1rlKUPCRP6zlH4Y0RoD",
+      "title": "What About Us",
+      "artist": "Pink",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0297ccfc62cf466b6a5ae6b67f",
+      "spotifyTrack": "What About Us",
+      "spotifyArtist": "P!nk",
+      "confidence": 4
+    },
+    {
+      "id": "6D1eYG8tm3ju3HheLbQfDq",
+      "title": "Jaloezie",
+      "artist": "Adele Bloemendaal",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e026f3dc135f2c68856cb62c49a",
+      "spotifyTrack": "Goeie Ouwe Geur",
+      "spotifyArtist": "Adele Bloemendaal",
+      "confidence": 4
+    },
+    {
+      "id": "2wMm29DAyC3yi18rYw9olN",
+      "title": "Ken je Mij",
+      "artist": "Trijntje Oosterhuis",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e022124989735e24864aace302e",
+      "spotifyTrack": "Ken Je Mij",
+      "spotifyArtist": "Trijntje Oosterhuis",
+      "confidence": 8
+    },
+    {
+      "id": "1trvWAMuO0cTT9y4xh2B25",
+      "title": "Leun op Mij",
+      "artist": "Ruth Jacott",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e023dc3849cbbe4b787f1c0a420",
+      "spotifyTrack": "Leun Op Mij",
+      "spotifyArtist": "Ruth Jacott",
+      "confidence": 8
+    },
+    {
+      "id": "71RkpssrjPQ2BMFfTZQrxK",
+      "title": "Shackles",
+      "artist": "Mary Mary",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0285ba427424ce99a14c88685e",
+      "spotifyTrack": "Shackles (Praise You)",
+      "spotifyArtist": "Mary Mary",
+      "confidence": 6
+    },
+    {
+      "id": "44Qo2wXTAtNqhcQQc30fOC",
+      "title": "Dance Monkey",
+      "artist": "Tones and I",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e024825aaa2ef0d72461644f113",
+      "spotifyTrack": "Dance Monkey",
+      "spotifyArtist": "Tones And I",
+      "confidence": 8
+    },
+    {
+      "id": "2KHTtX0kOkXoM3rwutKzJs",
+      "title": "Sweet Dreams",
+      "artist": "Eurythmics",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02b3994c94dfb241923664bb4d",
+      "spotifyTrack": "Sweet Dreams (Are Made of This) - 2005 Remaster",
+      "spotifyArtist": "Eurythmics",
+      "confidence": 6
+    },
+    {
+      "id": "RJFitx7tVOfcQ4lpmhcKO",
+      "title": "Rolling In the Deep",
+      "artist": "Adèle",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02e63ac9f24aab9acc90f81960",
+      "spotifyTrack": "Rolling in the Deep",
+      "spotifyArtist": "Adele",
+      "confidence": 8
+    },
+    {
+      "id": "2VgJqmruMTDKdEeumBMWwr",
+      "title": "My Immortal",
+      "artist": "Evanescence",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0225f49ab23f0ec6332efef432",
+      "spotifyTrack": "My Immortal",
+      "spotifyArtist": "Evanescence",
+      "confidence": 8
+    },
+    {
+      "id": "1jmI8T1HnICurvWWDTgWYn",
+      "title": "Une Belle Histoire",
+      "artist": "Michel Fugain",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02b2b4b12565a8c7c8118cb8ab",
+      "spotifyTrack": "Une belle histoire",
+      "spotifyArtist": "Michel Fugain & Le Big Bazar",
+      "confidence": 6
+    },
+    {
+      "id": "2e2sbGRpTOYshm5lVHpvU2",
+      "title": "Zitten in de Trein",
+      "artist": "Yentl en de Boer",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e020f6e26bf6aa3b3a3450f75ec",
+      "spotifyTrack": "Zitten in de trein",
+      "spotifyArtist": "Yentl en de Boer",
+      "confidence": 8
+    },
+    {
+      "id": "2PQvQNu8b5SAPnqFNKV5Yo",
+      "title": "UpTown Funk",
+      "artist": "Bruno Mars",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02232711f7d66a1e19e89e28c5",
+      "spotifyTrack": "24K Magic",
+      "spotifyArtist": "Bruno Mars",
+      "confidence": 4
+    },
+    {
+      "id": "1LkehPkuTq9w9kQeTXTXz7",
+      "title": "Turn The Beat Around",
+      "artist": "Gloria Estefan",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e029a5f1ce8162f5cbf3b8d6a6a",
+      "spotifyTrack": "Turn the Beat Around",
+      "spotifyArtist": "Gloria Estefan",
+      "confidence": 8
+    },
+    {
+      "id": "7vS79Cjg7Jeedbzoj6D5ZF",
+      "title": "Poppa Joe",
+      "artist": "The Sweet",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e028b3ba1f948e3fd0ac19b9792",
+      "spotifyTrack": "Poppa Joe",
+      "spotifyArtist": "The Sweet",
+      "confidence": 8
+    },
+    {
+      "id": "5I9UMEfAy4o1hgyr2DUXtx",
+      "title": "Empire State of Mind",
+      "artist": "Alicia Keys",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02725655155db16498af93302a",
+      "spotifyTrack": "Empire State of Mind, Pt. 2",
+      "spotifyArtist": "Alicia Keys",
+      "confidence": 6
+    },
+    {
+      "id": "6nAPcSNhLFMqVU4A3Shae9",
+      "title": "Mannen met de Griep",
+      "artist": "Mylou Frencken",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02e408de857acdf4ae152733e7",
+      "spotifyTrack": "Mannen Met De Griep",
+      "spotifyArtist": "Mylou Frencken",
+      "confidence": 8
+    },
+    {
+      "id": "JMATYH5w6rylsMH4ldZJM",
+      "title": "All Of Me",
+      "artist": "John Legend",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02bdcc3b587b5249932bc415c2",
+      "spotifyTrack": "All of Me",
+      "spotifyArtist": "John Legend",
+      "confidence": 8
+    },
+    {
+      "id": "6IMVvqGtr4t13oK5sZ3yXo",
+      "title": "Use It For Good",
+      "artist": "Fallulah",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02f950b663e3b2c66e957c73e7",
+      "spotifyTrack": "Use It for Good",
+      "spotifyArtist": "Fallulah",
+      "confidence": 8
+    },
+    {
+      "id": "3W9NVfDWmyjK4FnrgH6qYe",
+      "title": "Make You Feel My Love",
+      "artist": "Adele",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0289d0ff2366a208016b6e9c6e",
+      "spotifyTrack": "Make You Feel My Love",
+      "spotifyArtist": "Adele",
+      "confidence": 8
+    },
+    {
+      "id": "War9kzj4ru4FHZyl8qoII",
+      "title": "Mag ik Dan Bij Jou",
+      "artist": "Claudia de Breij",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02bb744c1e9bc4aaaaadafe324",
+      "spotifyTrack": "Mag ik dan bij jou - Single Version",
+      "spotifyArtist": "Claudia De Breij",
+      "confidence": 6
+    },
+    {
+      "id": "4Kzn1vANiPzKInVlPY8smD",
+      "title": "Mis Je Zo Graag",
+      "artist": "Claudia de Breij",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e021e04e0d6c38e0ebf6f45980a",
+      "spotifyTrack": "Mis je zo graag",
+      "spotifyArtist": "Claudia De Breij",
+      "confidence": 8
+    },
+    {
+      "id": "5NhFvkLWVyK3szL2Aryqsx",
+      "title": "Bills Bills Bills",
+      "artist": "Destiny's Child",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e023718df75b57340c1947747e8",
+      "spotifyTrack": "Bills, Bills, Bills",
+      "spotifyArtist": "Destiny's Child",
+      "confidence": 8
+    },
+    {
+      "id": "36H8lJj7q6RB6LNlrPgbLr",
+      "title": "Suddenly I See",
+      "artist": "KT Tunstall",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02183730e8038fa632b2c227da",
+      "spotifyTrack": "Suddenly I See",
+      "spotifyArtist": "KT Tunstall",
+      "confidence": 8
+    },
+    {
+      "id": "4CD4oLTfdgrBwpH47rs8Xp",
+      "title": "Put Your Record On",
+      "artist": "Corinne Bailey Rae",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e0245bf20e3316005354593a800",
+      "spotifyTrack": "Put Your Records On",
+      "spotifyArtist": "Corinne Bailey Rae",
+      "confidence": 4
+    },
+    {
+      "id": "2EjkcYar75jIkBenuFseWn",
+      "title": "Don't Worry About Me",
+      "artist": "Frances",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e027291ce806de7c18c15601b99",
+      "spotifyTrack": "Don't Worry About Me",
+      "spotifyArtist": "Frances",
+      "confidence": 8
+    },
+    {
+      "id": "5I4tJ8dzVOs8JfjWms77mK",
+      "title": "No Roots",
+      "artist": "Alice Merton",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e025a7f4c570771175e7707c3f2",
+      "spotifyTrack": "No Roots",
+      "spotifyArtist": "Alice Merton",
+      "confidence": 8
+    },
+    {
+      "id": "5oyUlf1nMKsqMmSlY2iENv",
+      "title": "I Don't Wanna Hurt",
+      "artist": "Anouk",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e024f06f53fd2ced18b2df6d3ac",
+      "spotifyTrack": "I Don't Wanna Hurt",
+      "spotifyArtist": "Anouk",
+      "confidence": 8
+    },
+    {
+      "id": "7ji0AmBbCi2AcLBkVaYmw4",
+      "title": "Let me Down Easy",
+      "artist": "Sheppard",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e028a99868b5a57469de83fb9ba",
+      "spotifyTrack": "Let Me Down Easy",
+      "spotifyArtist": "Sheppard",
+      "confidence": 8
+    },
+    {
+      "id": "1juNsMDdnwr2Zsh93tiuNY",
+      "title": "Wings",
+      "artist": "Little Mix",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e025bec8b1a6a96e731dbd6f94f",
+      "spotifyTrack": "Wings",
+      "spotifyArtist": "Little Mix",
+      "confidence": 8
+    },
+    {
+      "id": "1qIuN3Oq9B3EUpRyjbZiwW",
+      "title": "Stil In Mij",
+      "artist": "Van Dik Hout",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02267497a8ce0e03927e386ade",
+      "spotifyTrack": "Stil In Mij",
+      "spotifyArtist": "Van Dik Hout",
+      "confidence": 8
+    },
+    {
+      "id": "3NxL6EVAiDhj4dae3RmEbv",
+      "title": "Clown",
+      "artist": "Emeli Sandé",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02623108b3d24c016e5a14374b",
+      "spotifyTrack": "Clown",
+      "spotifyArtist": "Emeli Sandé",
+      "confidence": 8
+    },
+    {
+      "id": "1mkA2PxegnX0pHbRwPjx1p",
+      "title": "Opgeruimd staat netjes",
+      "artist": "Kees Torn",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02be03a9db9dde90d184d28e33",
+      "spotifyTrack": "Opgeruimd Staat Netjes",
+      "spotifyArtist": "Bassie & Adriaan",
+      "confidence": 4
+    },
+    {
+      "id": "2bTtsPSMe5c5daqh4jJKNU",
+      "title": "Run",
+      "artist": "Leona Lewis",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02e6ad6ae83f74c9e3eb3132ab",
+      "spotifyTrack": "Run",
+      "spotifyArtist": "Leona Lewis",
+      "confidence": 8
+    },
+    {
+      "id": "1A7iBLxDKch8hZezhPDqhu",
+      "title": "Lucky",
+      "artist": "Jason Mraz",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02125b1a330b6f6100ab19dbed",
+      "spotifyTrack": "Lucky",
+      "spotifyArtist": "Jason Mraz",
+      "confidence": 8
+    },
+    {
+      "id": "3p1OJ0j7QH4ji0SMBL9CDY",
+      "title": "Turning Tables",
+      "artist": "Adele",
+      "imageUrl": "https://i.scdn.co/image/ab67616d00001e02e63ac9f24aab9acc90f81960",
+      "spotifyTrack": "Turning Tables",
+      "spotifyArtist": "Adele",
+      "confidence": 8
+    }
+  ],
+  "skipped": [],
+  "failed": [
+    {
+      "id": "jLMur91HdhfJqVvUtDGwD",
+      "title": "Mannen",
+      "artist": "Trein",
+      "reason": "Geen betrouwbare Spotify-match"
+    },
+    {
+      "id": "3G0Q9raXKjLD9jeiDdvNSU",
+      "title": "Chocola",
+      "artist": "Fay Lovsly",
+      "reason": "Geen betrouwbare Spotify-match"
+    }
+  ]
+}

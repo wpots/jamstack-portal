@@ -1,3 +1,4 @@
+import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
 import type { ProgramItem, ProgramSongEntry } from '@/composables/useContent/program.types';
 import { findRepertoireMatch } from '@/composables/useFeedback/resolveRatingSong.ts';
 
@@ -5,7 +6,7 @@ export type FeedbackDisplaySong = {
   sys?: { id?: string };
   title?: string;
   artist?: string;
-  albumart?: { url?: string };
+  imageUrl?: string;
 };
 
 type RepertoireSong = FeedbackDisplaySong & {
@@ -36,7 +37,7 @@ function mapPerformedSong(
       sys: { id: linkedScoreId },
       title: linked?.title || song.title || fromRepertoire?.title,
       artist: linked?.artist || song.artist || fromRepertoire?.artist,
-      albumart: linked?.albumart || fromRepertoire?.albumart,
+      imageUrl: resolveImageUrlFromSources(song, linked, fromRepertoire),
     };
   }
 
@@ -45,7 +46,7 @@ function mapPerformedSong(
       sys: { id: fromRepertoire.sys.id },
       title: fromRepertoire.title || song.title,
       artist: fromRepertoire.artist || song.artist,
-      albumart: fromRepertoire.albumart,
+      imageUrl: resolveImageUrlFromSources(song, fromRepertoire),
     };
   }
 

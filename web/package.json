@@ -7,7 +7,9 @@
     "dev": "cd .. && netlify dev --cwd web",
     "build": "vite build",
     "test:unit": "jest",
-    "lint": "eslint --ext .js,.ts,.vue src"
+    "lint": "eslint --ext .js,.ts,.vue src",
+    "migrate:score-images": "node scripts/migrate-score-image-urls.mjs",
+    "migrate:score-images:apply": "node scripts/migrate-score-image-urls.mjs --apply"
   },
   "dependencies": {
     "@apollo/client": "^3.7.9",

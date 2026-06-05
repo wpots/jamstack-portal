@@ -15,7 +15,7 @@ export type RepertoireEntry = {
   title?: string;
   artist?: string;
   sys?: { id?: string };
-  albumart?: { url?: string };
+  imageUrl?: string;
 };
 
 export type SongRatingSummary = {

@@ -207,7 +207,7 @@ const toDomain = {
       id: song.sys.id,
       title: song.title,
       artist: song.artist,
-      albumart: song.albumart,
+      imageUrl: typeof song.imageUrl === 'string' ? song.imageUrl : undefined,
       genre: song.genreCollection.items,
     })),
   mapTimeTable: (result: unknown): ProgramPage => ({

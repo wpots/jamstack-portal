@@ -38,9 +38,7 @@ export interface LinkedScore {
   };
   title?: string;
   artist?: string;
-  albumart?: {
-    url?: string;
-  };
+  imageUrl?: string;
 }
 
 export interface ProgramSongEntry {

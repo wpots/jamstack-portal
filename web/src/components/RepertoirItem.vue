@@ -5,7 +5,7 @@
         <LazyImage
           class="content"
           :srcset="[100]"
-          :media="{ landscape: { src: song.albumart?.url, alt: song.title } }"
+          :media="{ landscape: { src: albumArtUrl, alt: song.title } }"
         />
       </div>
 
@@ -17,6 +17,8 @@
   </li>
 </template>
 <script>
+import { computed } from 'vue';
+import { resolveImageUrl } from '@/composables/useContent/resolveImageUrl.ts';
 import LazyImage from './LazyImage.vue';
 
 export default {
@@ -29,6 +31,11 @@ export default {
         return {};
       },
     },
+  },
+  setup(props) {
+    const albumArtUrl = computed(() => resolveImageUrl(props.song));
+
+    return { albumArtUrl };
   },
 };
 </script>

@@ -3,9 +3,7 @@ query getRepertoirSongs {
     items {
       title
       artist
-      albumart {
-        url
-      }
+      imageUrl
       sys {
         id
       }

@@ -19,8 +19,10 @@
 </template>
 
 <script>
-import { ref, defineComponent, computed } from "vue";
+import { ref, defineComponent, computed, watch } from "vue";
 import { useContent } from "../../composables/useContent";
+import { prefetchSpotifyArtwork } from "@/composables/useSpotifyArtwork/index.ts";
+import { resolveSpotifyTrackId } from "@/composables/useContent/resolveArtwork.ts";
 import RepertoirList from "../RepertoirList.vue";
 import AppSortable from "../AppSortable.vue";
 import ContentfulRichText from "../ContentfulRichText.vue";
@@ -41,13 +43,27 @@ export default defineComponent({
   setup() {
     const sortBy = ref(false);
 
-    const { getRepertoirePage, sortSongs, fetchSongs } = useContent("repertoire");
+    const { getRepertoirePage, sortSongs, fetchSongs, getSongs } = useContent("repertoire");
     const filterGenres = computed(() => getRepertoirePage.value.genreFilterItems);
     const featuredSongs = computed(() => getRepertoirePage.value.featuredSongs);
 
-    const onComponentInView = () => {
-      fetchSongs();
+    const onComponentInView = async () => {
+      await fetchSongs();
     };
+
+    watch(
+      getSongs,
+      (songs) => {
+        if (!songs?.length) {
+          return;
+        }
+
+        prefetchSpotifyArtwork(
+          songs.map((song) => resolveSpotifyTrackId(song)).filter(Boolean),
+        );
+      },
+      { immediate: true },
+    );
 
     const onUpdateSortable = genre => {
       sortBy.value = genre;

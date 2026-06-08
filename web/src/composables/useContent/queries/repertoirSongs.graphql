@@ -3,6 +3,7 @@ query getRepertoirSongs {
     items {
       title
       artist
+      spotifyTrackId
       imageUrl
       sys {
         id

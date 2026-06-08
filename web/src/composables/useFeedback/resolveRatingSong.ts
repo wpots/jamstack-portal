@@ -16,6 +16,7 @@ export type RepertoireEntry = {
   artist?: string;
   sys?: { id?: string };
   imageUrl?: string;
+  spotifyTrackId?: string;
 };
 
 export type SongRatingSummary = {

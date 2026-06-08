@@ -34,7 +34,11 @@ import AppRatingItem from '@/components/AppRatingItem.vue';
 import ProgramSongCard from '@/components/program/ProgramSongCard.vue';
 import { useContent } from '@/composables/useContent';
 import { useFeedback } from '@/composables/useFeedback';
-import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
+import {
+  resolveManualImageUrlFromSources,
+  resolveSpotifyTrackIdFromSources,
+} from '@/composables/useContent/resolveArtwork.ts';
+import { prefetchSpotifyArtwork } from '@/composables/useSpotifyArtwork/index.ts';
 import { resolveRatingSongIdentity } from '@/composables/useFeedback/resolveRatingSong.ts';
 import { useFeedbackAvailability } from '@/composables/useFeedback/availability';
 import type { LinkedScore } from '@/composables/useContent/program.types';
@@ -42,6 +46,7 @@ import type { LinkedScore } from '@/composables/useContent/program.types';
 interface ProgramSongGridItem {
   title: string;
   artist?: string;
+  spotifyTrackId?: string;
   imageUrl?: string;
   linkedScore?: LinkedScore;
 }
@@ -77,7 +82,12 @@ export default defineComponent({
       const repertoireMatch = identity.repertoireMatch;
 
       return {
-        imageUrl: resolveImageUrlFromSources(song, song.linkedScore, repertoireMatch),
+        spotifyTrackId: resolveSpotifyTrackIdFromSources(
+          song,
+          song.linkedScore,
+          repertoireMatch,
+        ),
+        imageUrl: resolveManualImageUrlFromSources(song, song.linkedScore, repertoireMatch),
         artist: song.linkedScore?.artist || repertoireMatch?.artist || song.artist,
         sys: identity.id.startsWith('rating-') ? undefined : { id: identity.id },
         title: song.linkedScore?.title || repertoireMatch?.title || song.title,
@@ -87,6 +97,15 @@ export default defineComponent({
     onMounted(async () => {
       await fetchSongs();
       repertoireReady.value = true;
+
+      const trackIds = props.songs.flatMap((song) => {
+        const identity = getSongIdentity(song);
+        return [
+          resolveSpotifyTrackIdFromSources(song, song.linkedScore, identity.repertoireMatch),
+        ];
+      });
+
+      await prefetchSpotifyArtwork(trackIds);
 
       if (showVotingSummary.value) {
         await fetchSongRatings(getSongs.value || []);

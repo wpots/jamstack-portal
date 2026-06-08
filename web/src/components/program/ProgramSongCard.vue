@@ -1,11 +1,10 @@
 <template>
   <component :is="tag" class="program-song-card">
     <div class="program-song-card__art">
-      <img
-        v-if="albumArtUrl"
-        :src="albumArtUrl"
+      <SongArtwork
+        :sources="artworkSources"
         :alt="titleText"
-        class="program-song-card__art-image"
+        class-name="program-song-card__art-image"
       />
     </div>
     <div class="program-song-card__copy">
@@ -17,7 +16,7 @@
 
 <script lang="ts">
 import { computed, defineComponent, PropType } from 'vue';
-import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
+import SongArtwork from '@/components/SongArtwork.vue';
 import type { LinkedScore } from '@/composables/useContent/program.types';
 
 type ProgramSongCardTag = 'article' | 'div';
@@ -25,12 +24,14 @@ type ProgramSongCardTag = 'article' | 'div';
 interface ProgramSongCardItem {
   title: string;
   artist?: string;
+  spotifyTrackId?: string;
   imageUrl?: string;
   linkedScore?: LinkedScore;
 }
 
 export default defineComponent({
   name: 'ProgramSongCard',
+  components: { SongArtwork },
   props: {
     song: {
       type: Object as PropType<ProgramSongCardItem>,
@@ -46,13 +47,11 @@ export default defineComponent({
     },
   },
   setup(props) {
-    const albumArtUrl = computed(
-      () => resolveImageUrlFromSources(props.song, props.song.linkedScore),
-    );
+    const artworkSources = computed(() => [props.song, props.song.linkedScore]);
     const titleText = computed(() => props.song.title || props.song.linkedScore?.title || '');
     const artistText = computed(() => props.song.artist || props.song.linkedScore?.artist || '');
 
-    return { albumArtUrl, titleText, artistText };
+    return { artworkSources, titleText, artistText };
   },
 });
 </script>

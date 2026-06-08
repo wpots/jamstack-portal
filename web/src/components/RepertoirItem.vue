@@ -2,10 +2,10 @@
   <li>
     <div class="list-item__content row">
       <div class="list-item__figure col-3">
-        <LazyImage
-          class="content"
-          :srcset="[100]"
-          :media="{ landscape: { src: albumArtUrl, alt: song.title } }"
+        <SongArtwork
+          class="content song-artwork"
+          :sources="[song]"
+          :alt="song.title"
         />
       </div>
 
@@ -17,12 +17,10 @@
   </li>
 </template>
 <script>
-import { computed } from 'vue';
-import { resolveImageUrl } from '@/composables/useContent/resolveImageUrl.ts';
-import LazyImage from './LazyImage.vue';
+import SongArtwork from './SongArtwork.vue';
 
 export default {
-  components: { LazyImage },
+  components: { SongArtwork },
   name: 'RepertoirItem',
   props: {
     song: {
@@ -32,10 +30,13 @@ export default {
       },
     },
   },
-  setup(props) {
-    const albumArtUrl = computed(() => resolveImageUrl(props.song));
-
-    return { albumArtUrl };
-  },
 };
 </script>
+<style scoped>
+.song-artwork {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+</style>

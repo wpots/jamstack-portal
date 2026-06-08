@@ -38,12 +38,14 @@ export interface LinkedScore {
   };
   title?: string;
   artist?: string;
+  spotifyTrackId?: string;
   imageUrl?: string;
 }
 
 export interface ProgramSongEntry {
   title: string;
   artist?: string;
+  spotifyTrackId?: string;
   imageUrl?: string;
   linkedScore?: LinkedScore;
 }

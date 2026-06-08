@@ -60,6 +60,7 @@ query getProgramPageQuery($concertId: String!) {
               items {
                 title
                 artist
+                spotifyTrackId
                 imageUrl
                 linkedRepertoire {
                   sys {
@@ -67,6 +68,7 @@ query getProgramPageQuery($concertId: String!) {
                   }
                   title
                   artist
+                  spotifyTrackId
                   imageUrl
                 }
               }

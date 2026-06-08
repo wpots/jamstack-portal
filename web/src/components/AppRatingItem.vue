@@ -113,6 +113,7 @@
 <script lang="ts">
 import { computed, defineComponent, nextTick, reactive, ref } from 'vue';
 import AppSongCard from '@/components/AppSongCard.vue';
+import { useSongArtwork } from '@/composables/useSpotifyArtwork/index.ts';
 import { useFeedback } from '../composables/useFeedback';
 import { normalizeRatingId } from '../composables/useFeedback/resolveRatingSong.ts';
 
@@ -164,7 +165,8 @@ export default defineComponent({
     const { getSongRatings, resolveSongRating, setUserRating, isRatedSong } = useFeedback();
     const songTitle = computed(() => props.song?.title || 'Onbekend nummer');
     const songArtist = computed(() => props.song?.artist || '');
-    const songAlbumArt = computed(() => props.song?.imageUrl?.trim() || '');
+    const artworkSources = computed(() => [props.song].filter(Boolean));
+    const { artworkUrl: songAlbumArt } = useSongArtwork(() => artworkSources.value);
     const songId = computed(() => {
       if (props.ratingId) {
         return props.ratingId;

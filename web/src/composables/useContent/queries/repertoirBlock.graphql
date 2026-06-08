@@ -5,6 +5,7 @@ query getRepertoirBlock($anchor: String!) {
         items {
           artist
           title
+          spotifyTrackId
           imageUrl
         }
       }

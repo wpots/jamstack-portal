@@ -1,4 +1,7 @@
-import { resolveImageUrlFromSources } from '@/composables/useContent/resolveImageUrl.ts';
+import {
+  resolveManualImageUrlFromSources,
+  resolveSpotifyTrackIdFromSources,
+} from '@/composables/useContent/resolveArtwork.ts';
 import type { ProgramItem, ProgramSongEntry } from '@/composables/useContent/program.types';
 import { findRepertoireMatch } from '@/composables/useFeedback/resolveRatingSong.ts';
 
@@ -6,6 +9,7 @@ export type FeedbackDisplaySong = {
   sys?: { id?: string };
   title?: string;
   artist?: string;
+  spotifyTrackId?: string;
   imageUrl?: string;
 };
 
@@ -37,7 +41,8 @@ function mapPerformedSong(
       sys: { id: linkedScoreId },
       title: linked?.title || song.title || fromRepertoire?.title,
       artist: linked?.artist || song.artist || fromRepertoire?.artist,
-      imageUrl: resolveImageUrlFromSources(song, linked, fromRepertoire),
+      spotifyTrackId: resolveSpotifyTrackIdFromSources(song, linked, fromRepertoire),
+      imageUrl: resolveManualImageUrlFromSources(song, linked, fromRepertoire),
     };
   }
 
@@ -46,7 +51,8 @@ function mapPerformedSong(
       sys: { id: fromRepertoire.sys.id },
       title: fromRepertoire.title || song.title,
       artist: fromRepertoire.artist || song.artist,
-      imageUrl: resolveImageUrlFromSources(song, fromRepertoire),
+      spotifyTrackId: resolveSpotifyTrackIdFromSources(song, fromRepertoire),
+      imageUrl: resolveManualImageUrlFromSources(song, fromRepertoire),
     };
   }
 
@@ -57,6 +63,8 @@ function mapReferenceSong(song: ProgramSongEntry): FeedbackDisplaySong {
   return {
     title: song.title,
     artist: song.artist,
+    spotifyTrackId: song.spotifyTrackId,
+    imageUrl: song.imageUrl,
   };
 }
 

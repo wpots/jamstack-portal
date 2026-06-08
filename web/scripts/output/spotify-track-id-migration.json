@@ -1,0 +1,266 @@
+{
+  "generatedAt": "2026-06-08T12:50:00.017Z",
+  "mode": "apply",
+  "updated": [],
+  "skipped": [],
+  "failed": [
+    {
+      "id": "3p1OJ0j7QH4ji0SMBL9CDY",
+      "title": "Turning Tables",
+      "artist": "Adele",
+      "reason": "/entries/3p1OJ0j7QH4ji0SMBL9CDY 401: Access token invalid"
+    },
+    {
+      "id": "1A7iBLxDKch8hZezhPDqhu",
+      "title": "Lucky",
+      "artist": "Jason Mraz",
+      "reason": "/entries/1A7iBLxDKch8hZezhPDqhu 401: Access token invalid"
+    },
+    {
+      "id": "2bTtsPSMe5c5daqh4jJKNU",
+      "title": "Run",
+      "artist": "Leona Lewis",
+      "reason": "/entries/2bTtsPSMe5c5daqh4jJKNU 401: Access token invalid"
+    },
+    {
+      "id": "1mkA2PxegnX0pHbRwPjx1p",
+      "title": "Opgeruimd staat netjes",
+      "artist": "Kees Torn",
+      "reason": "/entries/1mkA2PxegnX0pHbRwPjx1p 401: Access token invalid"
+    },
+    {
+      "id": "3NxL6EVAiDhj4dae3RmEbv",
+      "title": "Clown",
+      "artist": "Emeli Sandé",
+      "reason": "/entries/3NxL6EVAiDhj4dae3RmEbv 401: Access token invalid"
+    },
+    {
+      "id": "1qIuN3Oq9B3EUpRyjbZiwW",
+      "title": "Stil In Mij",
+      "artist": "Van Dik Hout",
+      "reason": "/entries/1qIuN3Oq9B3EUpRyjbZiwW 401: Access token invalid"
+    },
+    {
+      "id": "1juNsMDdnwr2Zsh93tiuNY",
+      "title": "Wings",
+      "artist": "Little Mix",
+      "reason": "/entries/1juNsMDdnwr2Zsh93tiuNY 401: Access token invalid"
+    },
+    {
+      "id": "7ji0AmBbCi2AcLBkVaYmw4",
+      "title": "Let me Down Easy",
+      "artist": "Sheppard",
+      "reason": "/entries/7ji0AmBbCi2AcLBkVaYmw4 401: Access token invalid"
+    },
+    {
+      "id": "5oyUlf1nMKsqMmSlY2iENv",
+      "title": "I Don't Wanna Hurt",
+      "artist": "Anouk",
+      "reason": "/entries/5oyUlf1nMKsqMmSlY2iENv 401: Access token invalid"
+    },
+    {
+      "id": "5I4tJ8dzVOs8JfjWms77mK",
+      "title": "No Roots",
+      "artist": "Alice Merton",
+      "reason": "/entries/5I4tJ8dzVOs8JfjWms77mK 401: Access token invalid"
+    },
+    {
+      "id": "2EjkcYar75jIkBenuFseWn",
+      "title": "Don't Worry About Me",
+      "artist": "Frances",
+      "reason": "/entries/2EjkcYar75jIkBenuFseWn 401: Access token invalid"
+    },
+    {
+      "id": "4CD4oLTfdgrBwpH47rs8Xp",
+      "title": "Put Your Record On",
+      "artist": "Corinne Bailey Rae",
+      "reason": "/entries/4CD4oLTfdgrBwpH47rs8Xp 401: Access token invalid"
+    },
+    {
+      "id": "36H8lJj7q6RB6LNlrPgbLr",
+      "title": "Suddenly I See",
+      "artist": "KT Tunstall",
+      "reason": "/entries/36H8lJj7q6RB6LNlrPgbLr 401: Access token invalid"
+    },
+    {
+      "id": "5NhFvkLWVyK3szL2Aryqsx",
+      "title": "Bills Bills Bills",
+      "artist": "Destiny's Child",
+      "reason": "/entries/5NhFvkLWVyK3szL2Aryqsx 401: Access token invalid"
+    },
+    {
+      "id": "4Kzn1vANiPzKInVlPY8smD",
+      "title": "Mis Je Zo Graag",
+      "artist": "Claudia de Breij",
+      "reason": "/entries/4Kzn1vANiPzKInVlPY8smD 401: Access token invalid"
+    },
+    {
+      "id": "War9kzj4ru4FHZyl8qoII",
+      "title": "Mag ik Dan Bij Jou",
+      "artist": "Claudia de Breij",
+      "reason": "/entries/War9kzj4ru4FHZyl8qoII 401: Access token invalid"
+    },
+    {
+      "id": "3W9NVfDWmyjK4FnrgH6qYe",
+      "title": "Make You Feel My Love",
+      "artist": "Adele",
+      "reason": "/entries/3W9NVfDWmyjK4FnrgH6qYe 401: Access token invalid"
+    },
+    {
+      "id": "6IMVvqGtr4t13oK5sZ3yXo",
+      "title": "Use It For Good",
+      "artist": "Fallulah",
+      "reason": "/entries/6IMVvqGtr4t13oK5sZ3yXo 401: Access token invalid"
+    },
+    {
+      "id": "JMATYH5w6rylsMH4ldZJM",
+      "title": "All Of Me",
+      "artist": "John Legend",
+      "reason": "/entries/JMATYH5w6rylsMH4ldZJM 401: Access token invalid"
+    },
+    {
+      "id": "6nAPcSNhLFMqVU4A3Shae9",
+      "title": "Mannen met de Griep",
+      "artist": "Mylou Frencken",
+      "reason": "/entries/6nAPcSNhLFMqVU4A3Shae9 401: Access token invalid"
+    },
+    {
+      "id": "5I9UMEfAy4o1hgyr2DUXtx",
+      "title": "Empire State of Mind",
+      "artist": "Alicia Keys",
+      "reason": "/entries/5I9UMEfAy4o1hgyr2DUXtx 401: Access token invalid"
+    },
+    {
+      "id": "7vS79Cjg7Jeedbzoj6D5ZF",
+      "title": "Poppa Joe",
+      "artist": "The Sweet",
+      "reason": "/entries/7vS79Cjg7Jeedbzoj6D5ZF 401: Access token invalid"
+    },
+    {
+      "id": "1LkehPkuTq9w9kQeTXTXz7",
+      "title": "Turn The Beat Around",
+      "artist": "Gloria Estefan",
+      "reason": "/entries/1LkehPkuTq9w9kQeTXTXz7 401: Access token invalid"
+    },
+    {
+      "id": "2PQvQNu8b5SAPnqFNKV5Yo",
+      "title": "UpTown Funk",
+      "artist": "Bruno Mars",
+      "reason": "/entries/2PQvQNu8b5SAPnqFNKV5Yo 401: Access token invalid"
+    },
+    {
+      "id": "2e2sbGRpTOYshm5lVHpvU2",
+      "title": "Zitten in de Trein",
+      "artist": "Yentl en de Boer",
+      "reason": "/entries/2e2sbGRpTOYshm5lVHpvU2 401: Access token invalid"
+    },
+    {
+      "id": "1jmI8T1HnICurvWWDTgWYn",
+      "title": "Une Belle Histoire",
+      "artist": "Michel Fugain",
+      "reason": "/entries/1jmI8T1HnICurvWWDTgWYn 401: Access token invalid"
+    },
+    {
+      "id": "2VgJqmruMTDKdEeumBMWwr",
+      "title": "My Immortal",
+      "artist": "Evanescence",
+      "reason": "/entries/2VgJqmruMTDKdEeumBMWwr 401: Access token invalid"
+    },
+    {
+      "id": "RJFitx7tVOfcQ4lpmhcKO",
+      "title": "Rolling In the Deep",
+      "artist": "Adèle",
+      "reason": "/entries/RJFitx7tVOfcQ4lpmhcKO 401: Access token invalid"
+    },
+    {
+      "id": "2KHTtX0kOkXoM3rwutKzJs",
+      "title": "Sweet Dreams",
+      "artist": "Eurythmics",
+      "reason": "/entries/2KHTtX0kOkXoM3rwutKzJs 401: Access token invalid"
+    },
+    {
+      "id": "44Qo2wXTAtNqhcQQc30fOC",
+      "title": "Dance Monkey",
+      "artist": "Tones and I",
+      "reason": "/entries/44Qo2wXTAtNqhcQQc30fOC 401: Access token invalid"
+    },
+    {
+      "id": "71RkpssrjPQ2BMFfTZQrxK",
+      "title": "Shackles",
+      "artist": "Mary Mary",
+      "reason": "/entries/71RkpssrjPQ2BMFfTZQrxK 401: Access token invalid"
+    },
+    {
+      "id": "1trvWAMuO0cTT9y4xh2B25",
+      "title": "Leun op Mij",
+      "artist": "Ruth Jacott",
+      "reason": "/entries/1trvWAMuO0cTT9y4xh2B25 401: Access token invalid"
+    },
+    {
+      "id": "2wMm29DAyC3yi18rYw9olN",
+      "title": "Ken je Mij",
+      "artist": "Trijntje Oosterhuis",
+      "reason": "/entries/2wMm29DAyC3yi18rYw9olN 401: Access token invalid"
+    },
+    {
+      "id": "6D1eYG8tm3ju3HheLbQfDq",
+      "title": "Jaloezie",
+      "artist": "Adele Bloemendaal",
+      "reason": "Geen betrouwbare Spotify-match"
+    },
+    {
+      "id": "4YP1rlKUPCRP6zlH4Y0RoD",
+      "title": "What About Us",
+      "artist": "Pink",
+      "reason": "/entries/4YP1rlKUPCRP6zlH4Y0RoD 401: Access token invalid"
+    },
+    {
+      "id": "WwNL1FmYmvcepUDr1Lxmf",
+      "title": "What Happens When A Woman",
+      "artist": "Artemisia",
+      "reason": "/entries/WwNL1FmYmvcepUDr1Lxmf 401: Access token invalid"
+    },
+    {
+      "id": "3nrGwsz2CWrcF9rgJPzf0g",
+      "title": "Love You More",
+      "artist": "Racoon",
+      "reason": "/entries/3nrGwsz2CWrcF9rgJPzf0g 401: Access token invalid"
+    },
+    {
+      "id": "3wZAV4it9iWAmlKDrVj4R6",
+      "title": "Creep",
+      "artist": "Radiohead",
+      "reason": "/entries/3wZAV4it9iWAmlKDrVj4R6 401: Access token invalid"
+    },
+    {
+      "id": "4J2e2ljv1JZwsPnVujxiiO",
+      "title": "Fix You",
+      "artist": "Coldplay",
+      "reason": "/entries/4J2e2ljv1JZwsPnVujxiiO 401: Access token invalid"
+    },
+    {
+      "id": "3phVbXkkNAwVNWAQFzNAq2",
+      "title": "No Time To Die",
+      "artist": "Billie Eilish",
+      "reason": "/entries/3phVbXkkNAwVNWAQFzNAq2 401: Access token invalid"
+    },
+    {
+      "id": "5KJZHJezbIkxZOXsMhOU75",
+      "title": "Licht en Donker",
+      "artist": "Froukje",
+      "reason": "/entries/5KJZHJezbIkxZOXsMhOU75 401: Access token invalid"
+    },
+    {
+      "id": "31qY3HFst49VPCOniogUm3",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "reason": "/entries/31qY3HFst49VPCOniogUm3 401: Access token invalid"
+    },
+    {
+      "id": "31r1DC02hk13oBHt2vDFs8",
+      "title": "Toxic",
+      "artist": "Britney Spears",
+      "reason": "/entries/31r1DC02hk13oBHt2vDFs8 401: Access token invalid"
+    }
+  ]
+}

@@ -88,6 +88,9 @@ const mapLegacySet = (title: string | undefined, set: unknown[]): ProgramSetItem
       .map((song) => ({
         title: typeof song.title === 'string' ? song.title : '',
         artist: typeof song.artist === 'string' ? song.artist : undefined,
+        spotifyTrackId:
+          typeof song.spotifyTrackId === 'string' ? song.spotifyTrackId : undefined,
+        imageUrl: typeof song.imageUrl === 'string' ? song.imageUrl : undefined,
         linkedScore: mapLinkedScore(song),
       }))
       .filter((song) => song.title);
@@ -168,6 +171,8 @@ const mapProgramPageItems = (items: unknown[]): ProgramItem[] => {
             .map((song) => ({
               title: typeof song.title === 'string' ? song.title : '',
               artist: typeof song.artist === 'string' ? song.artist : undefined,
+              spotifyTrackId:
+                typeof song.spotifyTrackId === 'string' ? song.spotifyTrackId : undefined,
               imageUrl: typeof song.imageUrl === 'string' ? song.imageUrl : undefined,
               linkedScore: mapLinkedScore(song.linkedRepertoire),
             }))
@@ -207,6 +212,8 @@ const toDomain = {
       id: song.sys.id,
       title: song.title,
       artist: song.artist,
+      spotifyTrackId:
+        typeof song.spotifyTrackId === 'string' ? song.spotifyTrackId : undefined,
       imageUrl: typeof song.imageUrl === 'string' ? song.imageUrl : undefined,
       genre: song.genreCollection.items,
     })),

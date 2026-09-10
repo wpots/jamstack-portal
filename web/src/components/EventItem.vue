@@ -20,26 +20,29 @@
           type="button"
           class="btn btn--round"
           :class="showDetails ? 'focus' : null"
+          :aria-expanded="showDetails"
+          aria-label="Toon evenementdetails"
         >
           <svg class="info__icon"><use href="#icon-info"></use></svg>
-          <span class="sr-only">toggle details</span>
         </button>
       </div>
 
       <div v-if="isDetailsVisible" class="event-body col-xs-12">
-        <p>{{ event.description }}</p>
-        <CallToAction v-if="actionLink" :cms="actionLink" />
+        <p v-if="event.description">{{ event.description }}</p>
+        <div v-if="actionLink" class="event-action">
+          <CallToAction :cms="actionLink" />
+        </div>
       </div>
     </div>
   </li>
 </template>
 <script>
-import { defineComponent, computed, ref } from "vue";
-import { toDomain } from "../composables/useContent/content.mapper";
-import CallToAction from "@/components/CallToAction.vue";
+import { defineComponent, computed, ref } from 'vue';
+import { toDomain } from '../composables/useContent/content.mapper';
+import CallToAction from '@/components/CallToAction.vue';
 
 export default defineComponent({
-  name: "EventItem",
+  name: 'EventItem',
   components: {
     CallToAction,
   },
@@ -68,28 +71,28 @@ export default defineComponent({
 
       if (props.event?.eventDetailPage?.siteSlug) {
         return {
-          linkText: "Koop Tickets",
+          linkText: 'Koop Tickets',
           path: `/concerts/${props.event.eventDetailPage.siteSlug}`,
         };
       }
 
       if (props.event?.eventDetailPage?.date) {
         const id = toDomain.dateAsId(props.event.eventDetailPage.date);
-        return { linkText: "Koop Tickets", path: `/concerts/${id}` };
+        return { linkText: 'Koop Tickets', path: `/concerts/${id}` };
       }
 
       return false;
     });
     const formattedDate = computed(() => {
       const [month, day, year] = [
-        new Intl.DateTimeFormat("nl-NL", { month: "short" })
+        new Intl.DateTimeFormat('nl-NL', { month: 'short' })
           .format(date.value)
-          .replace(".", "")
+          .replace('.', '')
           .toUpperCase(),
-        new Intl.DateTimeFormat("nl-NL", { day: "numeric" }).format(date.value),
-        new Intl.DateTimeFormat("nl-NL", { year: "numeric" }).format(date.value),
+        new Intl.DateTimeFormat('nl-NL', { day: 'numeric' }).format(date.value),
+        new Intl.DateTimeFormat('nl-NL', { year: 'numeric' }).format(date.value),
       ];
-      const time = new Intl.DateTimeFormat("nl-NL", { hour: "numeric", minute: "numeric" }).format(
+      const time = new Intl.DateTimeFormat('nl-NL', { hour: 'numeric', minute: 'numeric' }).format(
         date.value,
       );
       return {
@@ -107,13 +110,19 @@ export default defineComponent({
       return showDetails.value;
     });
 
-    return { actionLink, formattedDate, isDetailsVisible, showDetails, showToggle: props.showToggle };
+    return {
+      actionLink,
+      formattedDate,
+      isDetailsVisible,
+      showDetails,
+      showToggle: props.showToggle,
+    };
   },
 });
 </script>
 <style lang="scss" scoped>
-@use "@/assets/styles/common/variables" as *;
-@use "@/assets/styles/common/mixins" as *;
+@use '@/assets/styles/common/variables' as *;
+@use '@/assets/styles/common/mixins' as *;
 .event {
   padding-top: 1rem;
   border: 1px solid $smoke;
@@ -130,9 +139,12 @@ export default defineComponent({
 .event-body {
   padding: 1rem;
 }
+.event-action {
+  margin-top: 1rem;
+}
 .date {
   position: relative;
-  font-family: "Muli";
+  font-family: 'Muli';
   width: 4rem;
   height: 4rem;
   padding: 1.4rem 0.5rem 0.5rem 0.5rem;

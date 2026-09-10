@@ -61,7 +61,6 @@ query getProgramPageQuery($concertId: String!) {
                 title
                 artist
                 spotifyTrackId
-                imageUrl
                 linkedRepertoire {
                   sys {
                     id

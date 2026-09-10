@@ -29,6 +29,7 @@ export function useContent(id, ctx) {
   const layoutName = ctx?.layout || 'default';
   const previewConcertId = route.meta?.previewConcertId;
   const previewProgramPage = getProgramPreviewPage(previewConcertId);
+  const showcaseProgramPage = getProgramPreviewPage(slug);
 
   const { result: homepage } = useQuery(getHomePageQuery, { title: 'Home' }, () => ({
     enabled: enableQuery.home,
@@ -77,7 +78,11 @@ export function useContent(id, ctx) {
       return cmsProgramPage;
     }
 
-    return legacyTimeTable;
+    if (legacyTimeTable?.programItems?.length) {
+      return legacyTimeTable;
+    }
+
+    return showcaseProgramPage || legacyTimeTable;
   });
   const getRepertoirePage = computed(() => toDomain.mapRepertoire(repertoire.value));
   const getSongs = computed(() => toDomain.mapSongs(songs.value));

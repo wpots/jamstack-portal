@@ -40,6 +40,7 @@
 import { defineComponent, computed, ref } from 'vue';
 import { toDomain } from '../composables/useContent/content.mapper';
 import CallToAction from '@/components/CallToAction.vue';
+import { formatEventDate } from '@/utils/formatEventDate';
 
 export default defineComponent({
   name: 'EventItem',
@@ -63,7 +64,6 @@ export default defineComponent({
     },
   },
   setup(props) {
-    const date = computed(() => new Date(props.event.date));
     const actionLink = computed(() => {
       if (props.event?.externalLink?.url) {
         return props.event.externalLink;
@@ -83,23 +83,7 @@ export default defineComponent({
 
       return false;
     });
-    const formattedDate = computed(() => {
-      const [month, day, year] = [
-        new Intl.DateTimeFormat('nl-NL', { month: 'short' })
-          .format(date.value)
-          .replace('.', '')
-          .toUpperCase(),
-        new Intl.DateTimeFormat('nl-NL', { day: 'numeric' }).format(date.value),
-        new Intl.DateTimeFormat('nl-NL', { year: 'numeric' }).format(date.value),
-      ];
-      const time = new Intl.DateTimeFormat('nl-NL', { hour: 'numeric', minute: 'numeric' }).format(
-        date.value,
-      );
-      return {
-        date: { year, month, day },
-        time,
-      };
-    });
+    const formattedDate = computed(() => formatEventDate(props.event.date));
 
     const showDetails = ref(props.defaultExpanded);
     const isDetailsVisible = computed(() => {
